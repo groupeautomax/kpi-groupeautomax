@@ -167,6 +167,12 @@
     "modifiedTime": "2026-01-14T23:58:06.000Z",
     "name": "2025-12_Réalisé_VW V0.xlsx"
   },
+  "13KuuRs8k3zGY0XKFhE5p2RnwAmXruBFH": {
+    "dealer": "bmw",
+    "local_path": "sources/bmw_2026-11_R_alis_BMW_Sher.xlsx",
+    "modifiedTime": "2026-12-08T15:15:13.110Z",
+    "name": "2026-11 Réalisé BMW Sher.xlsx"
+  },
   "13MHlgjVRf6DpRlGZFNMajLalqVYebFdy": {
     "dealer": "vw",
     "local_path": "sources/vw_Bonis_cadres_VW_2026-07.xlsx",
